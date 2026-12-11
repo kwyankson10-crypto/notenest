@@ -1,5 +1,9 @@
 # NoteNest — notes
 
+<img src="docs/flyer.png" alt="notenest flyer" width="420">
+
+**[Download the Android APK](https://github.com/kwyankson10-crypto/notenest/releases/latest)**
+
 Warm, amber "cosy" notes app.
 
 ## Features
